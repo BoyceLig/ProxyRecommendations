@@ -1,6 +1,7 @@
+# 机场推荐：
 友情推荐1：Cherry VPN
 
-注册地址：<https://cherrycdnto.blob.core.windows.net/main/index.html?/#/register?code=0O1r8hO4>
+[注册地址](https://cherrycdnto.blob.core.windows.net/main/index.html?/#/register?code=0O1r8hO4)
 
 [讨论组](https://t.me/cherrylink_vpn)    
 
@@ -22,7 +23,7 @@
 
 友情推荐2：魔戒VPN
 
-注册链接：<https://www.mojie.nl/#/register?code=FX0UPsZ9>
+[注册链接](https://www.mojie.nl/#/register?code=FX0UPsZ9)
 
 [讨论组](https://t.me/Lord_Rings)    
 
@@ -44,7 +45,7 @@
 
 友情推荐3：喵子科学站
 
-注册链接：https://www.mzkxz-invite.us/auth/register?code=Um8K
+[注册链接](https://www.mzkxz-invite.us/auth/register?code=Um8K)
 
 [讨论组](https://t.me/mzkxzChat)    
 
@@ -58,11 +59,31 @@
 
 ✅年付/2年付套餐9折优惠码：welcome9year （首购）
 
+# 公益AI API推荐
+
+友情推荐1：AliLexiWalker（最快）
+
+[注册链接](https://alilexiwalker.dpdns.org/sign-up?aff=CpOO)
+
+邀请码：CpOO
+
+特色属性：
+
+✅永久免费使用
+
+✅可用模型特别多
+
+✅每天签到免费领取20
+
 ---
 
-友情推荐4：星驰 API（AI API 公益站）
+友情推荐2：星驰 API
 
-[注册链接](https://t.me/xingchi66bot?start=inv_862631730)    |    邀请码：A83MWJGTH65R
+[从TG注册链接（推荐：可以多获得一些额度）](https://t.me/xingchi66bot?start=inv_862631730)
+
+[从官网注册链接](https://xingchiapi.com/register?aff=A83MWJGTH65R)
+
+邀请码：A83MWJGTH65R
 
 特色属性：
 
@@ -76,9 +97,11 @@
 
 ---
 
-友情推荐5：Agent Router（AI API 公益站）
+友情推荐3：Agent Router
 
-[注册链接](https://agentrouter.org/register?aff=q3lN)     |   邀请码：q3lN
+[注册链接](https://agentrouter.org/register?aff=q3lN)
+
+邀请码：q3lN
 
 特色属性：
 
@@ -88,6 +111,40 @@
 
 ✅每天签到免费领取25刀
 
-✅Github一键注册
+---
+
+友情推荐4：可萌中转站
+
+[注册链接](https://api456.me/sign-up?aff=xfrr)
+
+邀请码：xfrr
+
+特色属性：
+
+✅永久免费使用
+
+✅可用模型特别多
+
+✅每天签到免费领取1硬币
+
+---
+
+---
+
+友情推荐4：OmniAi
+
+[从TG注册链接（推荐：可以多获得一些额度）](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_862631730)
+
+[从官网注册链接](https://sub.omniai.cc/register?aff=LA7PVZU2XFZ8)
+
+邀请码：LA7PVZU2XFZ8
+
+特色属性：
+
+✅永久免费使用
+
+✅可用 gpt-6.1-sol 和 gpt-6-astra 模型
+
+✅每天签到免费领取328刀
 
 **注：以上都是版主长期用下来觉得好用的推荐，不含广告费，纯友情推荐。会不定时更新推荐内容。**
