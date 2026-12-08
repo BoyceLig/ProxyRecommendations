@@ -11,6 +11,7 @@
 | 名称 | 注册地址及邀请码 | 群组 | 优势 |
 | :---: | :---: | :---: | :--- |
 | AliLexiWalker | [注册链接](https://alilexiwalker.dpdns.org/sign-up?aff=CpOO)<br>邀请码：CpOO | 无 | ✅博主测试速度最快的公益站了！！！<br>✅永久免费使用<br>✅可用模型特别多<br>✅每天签到免费领取20 |
+| ArityFlow | [注册链接](https://join.arityflow.top/register)<br>邀请码：3UWU7CA5 | [QQ群（注册后才可进群）](https://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=1134263213)<br>群号：1134263213 | ✅永久免费使用<br>✅新注册用户送30🍀<br>✅可模型超多<br>✅签到随机送30-50🍀 |
 | 星驰 API | [从TG注册链接（推荐：可以多获得一些额度）](https://t.me/xingchi66bot?start=inv_862631730)<br>[从官网注册链接](https://xingchiapi.com/register?aff=A83MWJGTH65R)<br>邀请码：A83MWJGTH65R | [讨论组](https://t.me/+chRu5a5-yophMGQx)<br>[公告板](https://t.me/xingchigongyi) | ✅送的额度最多<br>✅永久免费使用<br>✅可用 gpt-6.1-sol 模型<br>✅每天签到免费领取300刀<br>✅用的越多，送的越多 |
 | Agent Router | [注册链接](https://agentrouter.org/register?aff=q3lN)<br>邀请码：q3lN | [Discord](https://discord.gg/HgekCyHJqB)  | ✅永久免费使用<br>✅可用 gpt-6.2-astra 和 gpt-6.2-sol 模型<br>✅每天签到免费领取25刀 |
 | OmniAi | [从TG注册链接（推荐：可以多获得一些额度）](https://t.me/OmniAI_cc_Assistant_Bot?start=ref_862631730)<br>[从官网注册链接](https://sub.omniai.cc/register?aff=LA7PVZU2XFZ8)<br>邀请码：LA7PVZU2XFZ8 | [中文讨论组](https://t.me/omniai_zh)<br>[英文讨论组](https://t.me/omniai_en)<br>[公告板](https://t.me/OmniAi_FreeApi) | ✅永久免费使用<br>✅可用 gpt-6.1-sol 和 gpt-6-astra 模型<br>✅每天签到免费领取328刀 |
