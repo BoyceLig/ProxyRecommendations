@@ -10,7 +10,7 @@
 
 | 名称 | 注册地址及邀请码 | 群组 | 优势 | 备注 |
 | :---: | :---: | :---: | :--- | :--- |
-| AliLexiWalker | [注册链接](https://alilexiwalker.dpdns.org/sign-up?aff=CpOO)<br>邀请码：CpOO | 无 | ✅博主测试速度最快的公益站了！！！<br>✅永久免费使用<br>✅可用模型特别多<br>✅每天签到免费领取20 |
+| 贾维斯公益站 | [注册链接](https://jarvisai.to/register?aff=FPZFS4X5XZPY)<br>邀请码：FPZFS4X5XZPY | [讨论组](https://t.me/jarvisai_do_group)<br>[公告板](https://t.me/jarvisai_do) | ✅博主测试速度最快的公益站了！！！<br>✅永久免费使用<br>✅可用模型GPT-6.1 Sol、GPT-6.3 Astra和GPT-6 Astra<br>✅每天签到免费领取额度 |
 | OpenMinds | [注册链接](https://openminds.one/register?aff=X8EP5DVKPU84)<br>邀请码：X8EP5DVKPU84 | [讨论组](https://t.me/openminds_one_chat)<br>[公告板](https://t.me/openminds_one) | ✅永久免费使用<br>✅用的越多领的越多<br>✅可用 gpt-6.1-sol 和 gpt-6-astra 模型<br>✅每天 16:00、20:00准点开抢额度 |
 | Agent Router | [注册链接](https://agentrouter.org/register?aff=q3lN)<br>邀请码：q3lN | [Discord](https://discord.gg/HgekCyHJqB)  | ✅永久免费使用<br>✅可用 gpt-6.2-astra 和 gpt-6.2-sol 模型<br>✅每天签到免费领取25刀 |
 | 方舟 AI| [注册链接](https://arcabox.org/register?aff=RXNAKU5EXSYW)<br>邀请码：RXNAKU5EXSYW | [QQ群](https://qm.qq.com/q/lxw5f40vf4)<br>群号：714061519 | ✅永久免费使用<br>✅可用gpt-6.1-sol 模型<br>✅每天群内签到随机另一些积分<br>✅群内绑定可领20积分 | 105轮对话限制 |
